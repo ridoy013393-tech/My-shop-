@@ -1,0 +1,6 @@
+{
+  "name": "DokanFlow POS",
+  "description": "Multi-tenant Point of Sale, Inventory, Due Khata, and Google Drive Backup manager with English & Bengali support.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
